@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 30px;
+    color: #222;
+}
+
+h1 {
+    text-align: center;
+    color: #263238;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #37474f;
+}
+
+form {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #1976d2;
+}
+
+button {
+    padding: 10px 16px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #1976d2;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #125ca1;
+}
+
+#result {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#result > div {
+    width: 280px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+#result h3 {
+    margin-top: 0;
+    color: #1976d2;
+}
+
+#result p {
+    margin: 8px 0;
+}
+
+#result button:last-of-type {
+    background-color: #e53935;
+}
+
+#result button:last-of-type:hover {
+    background-color: #b71c1c;
+}

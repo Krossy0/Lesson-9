@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Sayt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Step Car Gallery</h1>
+
+    <form name="CarForm" onsubmit="OnSubmit(event)">
+        <input type="hidden" name="id">
+
+        <input type="text" name="model" placeholder="Model" required>
+        <input type="text" name="vendor" placeholder="Vendor" required>
+        <input type="number" name="year" placeholder="Year" required>
+        <input type="number" name="engine" placeholder="Engine" required> 
+        <input type="number" name="horsePower" placeholder="Horse Power" required>
+
+        <button type="submit" id="submit">Create</button>
+        <button type="button" onclick="CancelForm()">Cancel</button>
+    </form>
+
+    <hr>
+
+    <h2>Cars List</h2>
+    <div id="result"></div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

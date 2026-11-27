@@ -1,0 +1,13 @@
+{
+  "cars": [
+    {
+    "id": "1",
+    "model": "BMW M5",
+    "vendor": "BMW",
+    "year": 2023,
+    "engine": 4.4,
+    "horsePower": 625
+}
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
